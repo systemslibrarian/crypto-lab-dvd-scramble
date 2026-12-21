@@ -78,3 +78,13 @@ All runs are local to the browser. Work figures shown in the page are either act
 Counts: `npx vitest list --json` lists declarations; `npm test` expands parameter rows to 13 cases. `npx playwright test --list` lists 11 browser tests. `scripts/mutations.json` contains 13 entries. No tests are skipped.
 
 Mutation restoration hashes the JavaScript files listed by each fresh Vite build manifest. Unreferenced files left by browser artifact collection are excluded; baseline, mutant and restored builds still have to satisfy every assertion and hash check.
+
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **Original CSS system publication.** Makoto Tatebayashi, Natsume Matsuzaki, Hideshi Ishihara, Yoshihisa Fukushima. DVD著作権保護システム [DVD Content Scramble System]. ITE Technical Report 21(31), 1997, pp. 15–19. [doi:10.11485/itetr.21.31.0_15](https://doi.org/10.11485/itetr.21.31.0_15). The original 1997 Japanese-language system overview, with the English title supplied by its publisher.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.

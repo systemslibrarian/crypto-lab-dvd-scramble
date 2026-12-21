@@ -1,0 +1,29 @@
+{
+  "checkedUtc": "2026-12-21T15:07:12.595572+00:00",
+  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
+  "records": [
+    {
+      "doi": "10.11485/itetr.21.31.0_15",
+      "crossrefDoi": null,
+      "title": "DVD著作権保護システム",
+      "englishTitle": "DVD Content Scramble System",
+      "authors": [
+        "Makoto Tatebayashi",
+        "Natsume Matsuzaki",
+        "Hideshi Ishihara",
+        "Yoshihisa Fukushima"
+      ],
+      "year": 1997,
+      "publisher": "映像情報メディア学会",
+      "venue": "ITE Technical Report 21(31), pp. 15–19",
+      "officialSource": "https://www.jstage.jst.go.jp/article/itetr/21.31/0/21.31_15/_article/-char/en",
+      "registrationAgency": "JaLC",
+      "agencySource": "https://api.crossref.org/works/10.11485/itetr.21.31.0_15/agency",
+      "catalogId": null,
+      "catalogRowAtCheck": null,
+      "editionNote": "J-STAGE records original publication on 22 May 1997 and online deposit on 23 June 2017; 1997 is the citation year. English author names and English title follow J-STAGE’s English entry. DOI registration is JaLC; Crossref’s works lookup returns 404 because this is not a Crossref work. Metadata follows the publisher entry.",
+      "catalogSearchNote": "No DOI or English-title match in the bounded catalog searches; catalog identity unresolved.",
+      "citation": "Makoto Tatebayashi, Natsume Matsuzaki, Hideshi Ishihara, Yoshihisa Fukushima. DVD著作権保護システム [DVD Content Scramble System]. ITE Technical Report 21(31), 1997, pp. 15–19."
+    }
+  ]
+}
