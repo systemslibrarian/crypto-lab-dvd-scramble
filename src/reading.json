@@ -12,8 +12,8 @@
     "citation": "Rainer A. Rueppel. Correlation Immunity and the Summation Generator. Advances in Cryptology — CRYPTO ’85, LNCS 218, Springer, 1986, pp. 260–272.",
     "catalogId": "CL17079",
     "checkedUtc": "2026-12-23",
-    "label": "Original summation generator",
-    "note": "Introduces the summation generator, which adds the outputs of shift registers as integers with a carried bit, and studies its correlation immunity; CSS combines its two registers with the same kind of carried addition, one byte at a time (Exhibit 1)."
+    "label": "Summation generator and correlation immunity",
+    "note": "Studies the correlation immunity of the summation generator, which adds the outputs of shift registers as integers with a carried bit; CSS combines its two registers with the same kind of carried addition, one byte at a time (Exhibit 1)."
   },
   {
     "doi": "10.1007/3-540-39799-x_21",
