@@ -54,12 +54,6 @@ All runs are local to the browser. Work figures shown in the page are either act
 
 - [Boneh–Shoup v0.6 §3.8](https://toc.cryptobook.us/)
 
----
-
-*One of the browser demos in the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
-
-*"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
-
 ## Deviations from the brief
 
 - **Full carry is intentional (DV-BE1).** [Boneh–Shoup v0.6 §3.8](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf) prints an update based on x+y alone, omitting incoming carry. At x+y=255 with incoming carry=1, it contradicts the same section's mod-2^24 identity. This lab uses `sum=x+y+carry; z=sum&255; carry=sum>>>8`, consistent with the full addition in [libdvdcss css.c](https://people.freebsd.org/~wpaul/7_2_RELEASE/mplayer/css.c). No GPL source code was copied. A deterministic counterexample (s1=0x434c, s2=0x9cbcf2), plus 10,000 fresh random keys, checks the identity; a concrete book-rule mutation must fail.
@@ -102,3 +96,9 @@ The page and this list share `src/reading.json`. Run `npm run reading:write` in 
 - [WEP Crack](https://systemslibrarian.github.io/crypto-lab-wep-crack/)
 
 <!-- END GENERATED RELATED DEMOS -->
+
+---
+
+*One of the browser demos in the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
+
+*"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
