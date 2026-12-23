@@ -140,14 +140,31 @@
 
 <section id="further-reading" aria-labelledby="further-reading-title">
     <h2 id="further-reading-title">Further reading</h2>
-    <p>Construction specifications and implementation references for the components named below.</p>
-    <ul>
+    <p>The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.</p>
+    <ul role="list">
       <li><strong>Original CSS system publication.</strong> Makoto Tatebayashi, Natsume Matsuzaki, Hideshi Ishihara, Yoshihisa Fukushima. DVD著作権保護システム [DVD Content Scramble System]. ITE Technical Report 21(31), 1997, pp. 15–19. <a href="https://doi.org/10.11485/itetr.21.31.0_15" target="_blank" rel="noopener noreferrer">doi:10.11485/itetr.21.31.0_15</a>. The original 1997 Japanese-language system overview, with the English title supplied by its publisher.</li>
+      <li><strong>Original summation generator.</strong> Rainer A. Rueppel. Correlation Immunity and the Summation Generator. Advances in Cryptology — CRYPTO ’85, LNCS 218, Springer, 1986, pp. 260–272. <a href="https://doi.org/10.1007/3-540-39799-x_20" target="_blank" rel="noopener noreferrer">doi:10.1007/3-540-39799-x_20</a>. Introduces the summation generator, which adds the outputs of shift registers as integers with a carried bit, and studies its correlation immunity; CSS combines its two registers with the same kind of carried addition, one byte at a time (Exhibit 1).</li>
+      <li><strong>Divide-and-conquer attacks on combiners.</strong> T. Siegenthaler. Design of Combiners to Prevent Divide and Conquer Attacks. Advances in Cryptology — CRYPTO ’85, LNCS 218, Springer, 1986, pp. 273–279. <a href="https://doi.org/10.1007/3-540-39799-x_21" target="_blank" rel="noopener noreferrer">doi:10.1007/3-540-39799-x_21</a>. Addresses how to design the function that combines several shift registers against divide-and-conquer attacks, which solve for one register at a time instead of the whole key; Exhibit 2 is such an attack on CSS, with 2¹⁶ guesses of the smaller register instead of 2⁴⁰ keys.</li>
+      <li><strong>Correlations in combiners with memory.</strong> Willi Meier, Othmar Staffelbach. Correlation Properties of Combiners with Memory in Stream Ciphers. Journal of Cryptology 5(1), 1992, pp. 67–86. <a href="https://doi.org/10.1007/bf00191322" target="_blank" rel="noopener noreferrer">doi:10.1007/bf00191322</a>. Studies the correlation properties of combiners whose output depends on state kept from one step to the next; the carry of the CSS byte adder is such memory (Exhibits 1 and 3).</li>
+      <li><strong>2-adic analysis of combiners with memory.</strong> Andrew Klapper, Mark Goresky. Feedback Shift Registers, 2-Adic Span, and Combiners with Memory. Journal of Cryptology 10(2), 1997, pp. 111–147. <a href="https://doi.org/10.1007/s001459900024" target="_blank" rel="noopener noreferrer">doi:10.1007/s001459900024</a>. Analyses shift registers and combiners with memory through the 2-adic numbers, in which addition with carry is ordinary integer arithmetic; Exhibit 3 uses that view when it reads three carried byte additions as one addition modulo 2²⁴.</li>
+      <li><strong>Guess-and-determine attacks on LFSR ciphers.</strong> Enes Pasalic. On Guess and Determine Cryptanalysis of LFSR-Based Stream Ciphers. IEEE Transactions on Information Theory 55(7), 2009, pp. 3398–3406. <a href="https://doi.org/10.1109/tit.2009.2021316" target="_blank" rel="noopener noreferrer">doi:10.1109/tit.2009.2021316</a>. Analyses guess-and-determine attacks on LFSR-based stream ciphers, which guess some secret state bits and determine the rest from the keystream; Exhibit 2 guesses the smaller register’s 16 bits and determines the larger register’s 24-bit seed.</li>
     </ul>
   </section>
 
 <!-- END GENERATED FURTHER READING -->
+<!-- BEGIN GENERATED RELATED DEMOS -->
 
+<nav class="related-demos" aria-labelledby="related-demos-title">
+    <h2 id="related-demos-title">Related demos</h2>
+    <ul role="list">
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-lfsr-forge/">LFSR Forge</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-export-grade/">Export Grade</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-air-stream/">Air Stream</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-wep-crack/">WEP Crack</a></li>
+    </ul>
+  </nav>
+
+<!-- END GENERATED RELATED DEMOS -->
 <footer class="scripture-footer"><p>So whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31</p></footer>
 <script type="module" src="/src/main.ts"></script>
 </body></html>

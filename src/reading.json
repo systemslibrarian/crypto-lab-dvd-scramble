@@ -6,5 +6,45 @@
     "checkedUtc": "2026-12-21",
     "label": "Original CSS system publication",
     "note": "The original 1997 Japanese-language system overview, with the English title supplied by its publisher."
+  },
+  {
+    "doi": "10.1007/3-540-39799-x_20",
+    "citation": "Rainer A. Rueppel. Correlation Immunity and the Summation Generator. Advances in Cryptology — CRYPTO ’85, LNCS 218, Springer, 1986, pp. 260–272.",
+    "catalogId": "CL17079",
+    "checkedUtc": "2026-12-23",
+    "label": "Original summation generator",
+    "note": "Introduces the summation generator, which adds the outputs of shift registers as integers with a carried bit, and studies its correlation immunity; CSS combines its two registers with the same kind of carried addition, one byte at a time (Exhibit 1)."
+  },
+  {
+    "doi": "10.1007/3-540-39799-x_21",
+    "citation": "T. Siegenthaler. Design of Combiners to Prevent Divide and Conquer Attacks. Advances in Cryptology — CRYPTO ’85, LNCS 218, Springer, 1986, pp. 273–279.",
+    "catalogId": "CM537",
+    "checkedUtc": "2026-12-23",
+    "label": "Divide-and-conquer attacks on combiners",
+    "note": "Addresses how to design the function that combines several shift registers against divide-and-conquer attacks, which solve for one register at a time instead of the whole key; Exhibit 2 is such an attack on CSS, with 2¹⁶ guesses of the smaller register instead of 2⁴⁰ keys."
+  },
+  {
+    "doi": "10.1007/bf00191322",
+    "citation": "Willi Meier, Othmar Staffelbach. Correlation Properties of Combiners with Memory in Stream Ciphers. Journal of Cryptology 5(1), 1992, pp. 67–86.",
+    "catalogId": "CL17491",
+    "checkedUtc": "2026-12-23",
+    "label": "Correlations in combiners with memory",
+    "note": "Studies the correlation properties of combiners whose output depends on state kept from one step to the next; the carry of the CSS byte adder is such memory (Exhibits 1 and 3)."
+  },
+  {
+    "doi": "10.1007/s001459900024",
+    "citation": "Andrew Klapper, Mark Goresky. Feedback Shift Registers, 2-Adic Span, and Combiners with Memory. Journal of Cryptology 10(2), 1997, pp. 111–147.",
+    "catalogId": "CL17537",
+    "checkedUtc": "2026-12-23",
+    "label": "2-adic analysis of combiners with memory",
+    "note": "Analyses shift registers and combiners with memory through the 2-adic numbers, in which addition with carry is ordinary integer arithmetic; Exhibit 3 uses that view when it reads three carried byte additions as one addition modulo 2²⁴."
+  },
+  {
+    "doi": "10.1109/tit.2009.2021316",
+    "citation": "Enes Pasalic. On Guess and Determine Cryptanalysis of LFSR-Based Stream Ciphers. IEEE Transactions on Information Theory 55(7), 2009, pp. 3398–3406.",
+    "catalogId": "CL26381",
+    "checkedUtc": "2026-12-23",
+    "label": "Guess-and-determine attacks on LFSR ciphers",
+    "note": "Analyses guess-and-determine attacks on LFSR-based stream ciphers, which guess some secret state bits and determine the rest from the keystream; Exhibit 2 guesses the smaller register’s 16 bits and determines the larger register’s 24-bit seed."
   }
 ]

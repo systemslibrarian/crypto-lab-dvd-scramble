@@ -24,6 +24,92 @@
       "editionNote": "J-STAGE records original publication on 22 May 1997 and online deposit on 23 June 2017; 1997 is the citation year. English author names and English title follow J-STAGE’s English entry. DOI registration is JaLC; Crossref’s works lookup returns 404 because this is not a Crossref work. Metadata follows the publisher entry.",
       "catalogSearchNote": "No DOI or English-title match in the bounded catalog searches; catalog identity unresolved.",
       "citation": "Makoto Tatebayashi, Natsume Matsuzaki, Hideshi Ishihara, Yoshihisa Fukushima. DVD著作権保護システム [DVD Content Scramble System]. ITE Technical Report 21(31), 1997, pp. 15–19."
+    },
+    {
+      "doi": "10.1007/3-540-39799-x_20",
+      "title": "Correlation Immunity and the Summation Generator",
+      "authors": [
+        "Rainer A. Rueppel"
+      ],
+      "year": 1986,
+      "venue": "Advances in Cryptology — CRYPTO ’85, LNCS 218",
+      "publisher": "Springer",
+      "pages": "260–272",
+      "catalogId": "CL17079",
+      "editionNote": "The catalog gives 1986, the year the CRYPTO ’85 proceedings (LNCS 218) were printed; OpenAlex gives 2007, the date the chapter went online. Title and first author match.",
+      "identityStatus": "DOI, title and first author Rainer A. Rueppel match the Master Catalog row CL17079. OpenAlex has no abstract for this paper, so the note keeps to the title and to what the lab’s own exhibits use it for.",
+      "citation": "Rainer A. Rueppel. Correlation Immunity and the Summation Generator. Advances in Cryptology — CRYPTO ’85, LNCS 218, Springer, 1986, pp. 260–272.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-39799-x_20"
+    },
+    {
+      "doi": "10.1007/3-540-39799-x_21",
+      "title": "Design of Combiners to Prevent Divide and Conquer Attacks",
+      "authors": [
+        "T. Siegenthaler"
+      ],
+      "year": 1986,
+      "venue": "Advances in Cryptology — CRYPTO ’85, LNCS 218",
+      "publisher": "Springer",
+      "pages": "273–279",
+      "catalogId": "CM537",
+      "editionNote": "The catalog gives 1986, the year the CRYPTO ’85 proceedings (LNCS 218) were printed; OpenAlex gives 2007, the date the chapter went online. Title and first author match.",
+      "identityStatus": "DOI, title and first author T. Siegenthaler match the Master Catalog row CM537. OpenAlex has no abstract for this paper, so the note keeps to the title and to what the lab’s own exhibits use it for.",
+      "citation": "T. Siegenthaler. Design of Combiners to Prevent Divide and Conquer Attacks. Advances in Cryptology — CRYPTO ’85, LNCS 218, Springer, 1986, pp. 273–279.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-39799-x_21"
+    },
+    {
+      "doi": "10.1007/bf00191322",
+      "title": "Correlation properties of combiners with memory in stream ciphers",
+      "authors": [
+        "Willi Meier",
+        "Othmar Staffelbach"
+      ],
+      "year": 1992,
+      "venue": "Journal of Cryptology 5(1)",
+      "publisher": "Springer",
+      "pages": "67–86",
+      "catalogId": "CL17491",
+      "editionNote": "The journal version; the EUROCRYPT ’90 extended abstract (doi:10.1007/3-540-46877-3_18, catalog CL17362) is not cited.",
+      "identityStatus": "DOI, title, year 1992 and first author Willi Meier match the Master Catalog row CL17491. OpenAlex has no abstract for this paper, so the note keeps to the title and to what the lab’s own exhibits use it for.",
+      "citation": "Willi Meier, Othmar Staffelbach. Correlation Properties of Combiners with Memory in Stream Ciphers. Journal of Cryptology 5(1), 1992, pp. 67–86.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/bf00191322"
+    },
+    {
+      "doi": "10.1007/s001459900024",
+      "title": "Feedback shift registers, 2-adic span, and combiners with memory",
+      "authors": [
+        "Andrew Klapper",
+        "Mark Goresky"
+      ],
+      "year": 1997,
+      "venue": "Journal of Cryptology 10(2)",
+      "publisher": "Springer",
+      "pages": "111–147",
+      "catalogId": "CL17537",
+      "identityStatus": "DOI, title, year 1997 and first author Andrew Klapper match the Master Catalog row CL17537. OpenAlex has no abstract for this paper, so the note keeps to the title and to what the lab’s own exhibits use it for.",
+      "citation": "Andrew Klapper, Mark Goresky. Feedback Shift Registers, 2-Adic Span, and Combiners with Memory. Journal of Cryptology 10(2), 1997, pp. 111–147.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/s001459900024"
+    },
+    {
+      "doi": "10.1109/tit.2009.2021316",
+      "title": "On Guess and Determine Cryptanalysis of LFSR-Based Stream Ciphers",
+      "authors": [
+        "Enes Pasalic"
+      ],
+      "year": 2009,
+      "venue": "IEEE Transactions on Information Theory 55(7)",
+      "publisher": "IEEE",
+      "pages": "3398–3406",
+      "catalogId": "CL26381",
+      "identityStatus": "DOI, title, year 2009 and first author Enes Pasalic (OpenAlex: Enes Pašalić) match the Master Catalog row CL26381. The note was checked against the OpenAlex abstract.",
+      "citation": "Enes Pasalic. On Guess and Determine Cryptanalysis of LFSR-Based Stream Ciphers. IEEE Transactions on Information Theory 55(7), 2009, pp. 3398–3406.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/tit.2009.2021316"
     }
-  ]
+  ],
+  "researchPapersCheck": "2026-12-23: five research papers added to Further reading (the summation generator, divide-and-conquer and guess-and-determine attacks, and two analyses of combiners with memory); DOI, title, year and first author checked against OpenAlex (metadataSource on each record) and the Master Catalog. Only the Pasalic paper has an abstract in OpenAlex; the other notes keep to their titles and to the exhibits that use them."
 }
