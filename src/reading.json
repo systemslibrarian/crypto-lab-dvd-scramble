@@ -8,6 +8,17 @@
     "note": "The original 1997 Japanese-language system overview, with the English title supplied by its publisher."
   },
   {
+    "label": "The 1999 cryptanalysis of CSS",
+    "citation": "Frank A. Stevenson. Cryptanalysis of Contents Scrambling System. 8 November 1999.",
+    "doi": null,
+    "catalogId": null,
+    "checkedUtc": "2026-12-27",
+    "officialSource": "https://insecure.org/news/cryptanalysis_of_contents_scrambling_system.htm",
+    "linkLabel": "Author's 1999 report (no DOI listed)",
+    "noDoiReason": "A 1999 web report; no DOI is listed for it. The report has long been listed at www.insecure.org/news/cryptanalysis_of_contents_scrambling_system.htm; the page header of the printed copy read for this lab shows the same host and path, cut short.",
+    "note": "Section 2 describes the CSS stream cipher as a 17-bit and a 25-bit shift register whose output bytes are added with a carry, and gives the guess-and-determine attack with six known output bytes: guessing the start of the smaller register determines the larger register's state. That is the attack in Exhibit 2 and in the Challenge; sections 3 and 4, on the mangling step and the disk-key hash, are outside this lab."
+  },
+  {
     "doi": "10.1007/3-540-39799-x_20",
     "citation": "Rainer A. Rueppel. Correlation Immunity and the Summation Generator. Advances in Cryptology — CRYPTO ’85, LNCS 218, Springer, 1986, pp. 260–272.",
     "catalogId": "CL17079",

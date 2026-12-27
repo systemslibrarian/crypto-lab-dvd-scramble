@@ -1,0 +1,81 @@
+{
+  "exercise": "key-recovery",
+  "source": "Frank A. Stevenson, Cryptanalysis of Contents Scrambling System, 8 November 1999, section 2 (two LFSRs clocked eight times a byte, added with a carry kept to the next byte; LFSR1 17 bits from key bytes 1-2, LFSR2 25 bits with four taps from key bytes 3-5), together with the register sizes, taps and forced bits that this lab's page states for Boneh-Shoup v0.6 section 3.8. The book variant has no published test vector, so the values below are an independent re-derivation, not a published KAT.",
+  "computed_with": "scripts outside this repository: each register written as the bit recurrence a(n+size) = XOR of a(n+tap) and the two byte streams added as one integer modulo 2^320, which is a different route from the register stepping in src/css/lfsr.ts and from the table lookups in python/oracle.py. Python 3.14.6 on Linux.",
+  "construction": {
+    "register1_bits": 17,
+    "register1_taps": [
+      14,
+      0
+    ],
+    "register1_seed_from": "key bytes 1-2, little-endian, with bit 16 forced to 1",
+    "register2_bits": 25,
+    "register2_taps": [
+      12,
+      4,
+      3,
+      0
+    ],
+    "register2_seed_from": "key bytes 3-5, little-endian, with bit 24 forced to 1",
+    "output": "each register is clocked eight times a byte, low bit first; the two bytes are added with the carry kept for the next byte",
+    "key_bits": 40
+  },
+  "register1_period": 131071,
+  "register1_first3_hex": {
+    "0": "000049",
+    "1": "0100db",
+    "2": "02006d",
+    "20011": "2b4ebd",
+    "65535": "ffff71"
+  },
+  "keys": [
+    {
+      "key_hex": "0000000000",
+      "register1_seed": 0,
+      "register2_seed": 0,
+      "known_hex": "00004993c6c9c466",
+      "unseen_hex": "f8db78f48d8e50072edc7002037a5f27930b6659662711cb7ce557e7110d575d",
+      "keystream_40_hex": "00004993c6c9c466f8db78f48d8e50072edc7002037a5f27930b6659662711cb7ce557e7110d575d"
+    },
+    {
+      "key_hex": "ffffffffff",
+      "register1_seed": 65535,
+      "register2_seed": 16777215,
+      "known_hex": "feff711efb7027bb",
+      "unseen_hex": "5bbd58445f346cca1e6d4f98cfa895df8c4a47fe63e091df9d61e97abd601794",
+      "keystream_40_hex": "feff711efb7027bb5bbd58445f346cca1e6d4f98cfa895df8c4a47fe63e091df9d61e97abd601794"
+    },
+    {
+      "key_hex": "5cb2896a45",
+      "register1_seed": 45660,
+      "register2_seed": 4549257,
+      "known_hex": "e51c5b91abbb072e",
+      "unseen_hex": "3dbfd6b37875f7d35ed6928e58c9be05cda16c46f6b13ad4100ae0ff3a8526a6",
+      "keystream_40_hex": "e51c5b91abbb072e3dbfd6b37875f7d35ed6928e58c9be05cda16c46f6b13ad4100ae0ff3a8526a6"
+    },
+    {
+      "key_hex": "4c43f2bc9c",
+      "register1_seed": 17228,
+      "register2_seed": 10271986,
+      "known_hex": "3e0020e4a858f81c",
+      "unseen_hex": "714a5100a24b1107562f9d061714ddb8933f602d5687b476d9a7bc10c388819c",
+      "keystream_40_hex": "3e0020e4a858f81c714a5100a24b1107562f9d061714ddb8933f602d5687b476d9a7bc10c388819c"
+    },
+    {
+      "key_hex": "0123456789",
+      "register1_seed": 8961,
+      "register2_seed": 9004869,
+      "known_hex": "468a64e05e1b6139",
+      "unseen_hex": "46e8dd3feda38ac0cdc658c5da2ddd4a811618c638b0b1ab0b1aee44020d5e3d",
+      "keystream_40_hex": "468a64e05e1b613946e8dd3feda38ac0cdc658c5da2ddd4a811618c638b0b1ab0b1aee44020d5e3d"
+    }
+  ],
+  "three_byte_twin": {
+    "note": "two different keys with the same first three keystream bytes and different fourth byte",
+    "key_a_hex": "5cb2896a45",
+    "key_b_hex": "3412b10afa",
+    "shared_first3_hex": "e51c5b",
+    "key_a_known_hex": "e51c5b91abbb072e",
+    "key_b_known_hex": "e51c5bb9cec0ab64"
+  }
+}

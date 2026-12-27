@@ -1,0 +1,238 @@
+{
+  "recordedAt": "2026-12-27T22:57:56.854Z",
+  "testFile": "src/challenge/key-recovery.test.ts",
+  "sourceSha256": "04719b218d2938603a88dd7cde903bc4e1384be60854e328abbeb6fd78b4ae55",
+  "baselineArtifactSha256": "844b3c6c58d1a9cdd3ddf5fffd2eb25c83575b96ad8ece2acd8ccfd24322cdc7",
+  "restoredArtifactSha256": "844b3c6c58d1a9cdd3ddf5fffd2eb25c83575b96ad8ece2acd8ccfd24322cdc7",
+  "mutations": [
+    {
+      "name": "the known bytes are dropped from the win",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "656b5dfbbec0ca6f37e2fb1f96ad3ccde967c716a9f59e91221510a611405fee",
+      "failedTest": "each win condition is judged on its own"
+    },
+    {
+      "name": "the unseen bytes are dropped from the win",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "bd4654d2cad2ddc7a7b87d18e5bf68cf6b409f50939b06e3d94ac944cb854dd5",
+      "failedTest": "each win condition is judged on its own"
+    },
+    {
+      "name": "the unseen bytes are compared to the start of the keystream",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "8bba7843229a08360a8ec910fb6b82f18331d1261c7be09661e82773386274fc",
+      "failedTest": "each win condition is judged on its own"
+    },
+    {
+      "name": "one known byte fewer than the card says",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "ad729e6e3baaefeadd0e8640491fbf17a83a020a12df3c46351650922b6222fb",
+      "failedTest": "the game hands out eight known bytes and keeps 32 more, exactly as the fixture says"
+    },
+    {
+      "name": "half the unseen bytes are checked",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "d4de7d88cc833987bd597b51795c41755bd8faa487cf34ad78a95b353f70b205",
+      "failedTest": "the game hands out eight known bytes and keeps 32 more, exactly as the fixture says"
+    },
+    {
+      "name": "the kept-back bytes are the known ones again",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "d5ac75186185eae0a6946c5b810264c6d0926679f31d32ba792384f2af769015",
+      "failedTest": "the game hands out eight known bytes and keeps 32 more, exactly as the fixture says"
+    },
+    {
+      "name": "the three seed bytes are read in the wrong order",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "291082fe369af91deefd7de1586875de27ed661423bbf2a336cb070c7f1966e2",
+      "failedTest": "the game hands out eight known bytes and keeps 32 more, exactly as the fixture says"
+    },
+    {
+      "name": "every game keeps the same key",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "c34c72ce5862e0c4a3289217799c8d3a596bfba2d47fde6478975f9526e94909",
+      "failedTest": "every game draws a new key"
+    },
+    {
+      "name": "the helper answers with the large register instead",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "2717d9151fc302666130c4364d14cf1232b807f0b43d691d2e83de34246f45e0",
+      "failedTest": "small_register returns the first three output bytes of the 17-bit register"
+    },
+    {
+      "name": "the helper reads its bytes highest first",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "436e3b42f6a86ab2b0d439d9024874845de74ac6ea0947d7f71cea29509b7de3",
+      "failedTest": "small_register returns the first three output bytes of the 17-bit register"
+    },
+    {
+      "name": "the helper returns one output byte fewer",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "2bf67d06af0c7c038747e835c038b1c2b2b03e75906eca4b03de87a30c52d8b8",
+      "failedTest": "small_register returns the first three output bytes of the 17-bit register"
+    },
+    {
+      "name": "info() also tells the key",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "46b304f26721882764993abcf2fa1152c383cd1468ce73dd101261f96f27e691",
+      "failedTest": "the contract constants and what info() discloses"
+    },
+    {
+      "name": "info() accepts an argument",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "c2630813407820ad2ce908156c68373c9f2048823fe1294cf014cef0db6a26f2",
+      "failedTest": "the contract constants and what info() discloses"
+    },
+    {
+      "name": "more free calls than the card says",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "cc1d2870e2f3958e0c17db0c326fde1394178a7e4834d95d514b0826d9065c9f",
+      "failedTest": "the free calls to info and known are limited"
+    },
+    {
+      "name": "a bigger counted budget than the card says",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "d30e6044ddfa5a5957eedbeac897260bb6fa15c596cb81d5e7f684acfc429824",
+      "failedTest": "the contract constants and what info() discloses"
+    },
+    {
+      "name": "seeds cost one query a call instead of one each",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "3522dc65d0d47f7f7c73c080be34d6e376f8c2a92c72b0b42411b5d27d2c88b7",
+      "failedTest": "the counted budget is spent per input, not per call"
+    },
+    {
+      "name": "candidate keys cost one query a call instead of one each",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "56888916ae5bffba086818287d68973c269ffd86e89b6a05f04ef53a7380ec0c",
+      "failedTest": "the counted budget is spent per input, not per call"
+    },
+    {
+      "name": "one call may ask about every seed",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "e122bf3af404a94f2abd7214dac734b0072f86825b89a1243c550bfe09442372",
+      "failedTest": "one call may ask about at most 2,048 seeds and 2,048 candidate keys"
+    },
+    {
+      "name": "one call may send far more candidate keys",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "e4934402f2f89d7725c71d7eab43246af313342c6aef6f27a93f66a93c134593",
+      "failedTest": "one call may ask about at most 2,048 seeds and 2,048 candidate keys"
+    },
+    {
+      "name": "a candidate seed may be larger than the register",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "81a1fa64c4f65870c8130be470a2ceade96cb1fbe5009c6536c8989fbc5f2d45",
+      "failedTest": "one call may ask about at most 2,048 seeds and 2,048 candidate keys"
+    },
+    {
+      "name": "survivors names every candidate, not the ones that fit",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "78367681a32b73eca96c86192cb1728ba6c036659b8f70eb70caaf903174b283",
+      "failedTest": "survivors names the candidate keys that reproduce every known byte"
+    },
+    {
+      "name": "survivors pairs each seed with the wrong candidate",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "7437d568e86130131ccac562a3ed9b5e128ffb7ce3a2ee041f85baf6262b8175",
+      "failedTest": "survivors names the candidate keys that reproduce every known byte"
+    },
+    {
+      "name": "seeds may run past the last one",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "dfdf809077f13db691e2189f6f4aa9687fa1e072a08ef084440523f0865162b5",
+      "failedTest": "seeds past the last seed of the 17-bit register are refused"
+    },
+    {
+      "name": "the 17-bit register is given 17 free bits",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "8f8ac38bf3ebb35fea4dcd185847b969910d4e3eccf99b485fde6cac84cfd606",
+      "failedTest": "seeds past the last seed of the 17-bit register are refused"
+    },
+    {
+      "name": "an answer of any length is accepted",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "276916d997614299b4de75948e382b38e63224609ab42d7f9c7b44fa90c33a18",
+      "failedTest": "an answer that is not five bytes is an error, not a loss"
+    },
+    {
+      "name": "hexadecimal text is not named as the mistake",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "b907f565083edbed1289d17528e296a649ecfdbd3f6f56941dcfe8891ce53ed0",
+      "failedTest": "an answer that is not five bytes is an error, not a loss"
+    },
+    {
+      "name": "the explanation checks the unseen bytes first",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "ea9005b2b76006617c26d4969930b3be8e98a92666ceaa17d772d3cfc80ed32e",
+      "failedTest": "every explanation names the first condition that failed"
+    },
+    {
+      "name": "the winning title is different from the kit",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "9c0fb56a55aa35b6ad7ddffd65434fe76cbb5b00066e7e0727075474219799f7",
+      "failedTest": "every explanation names the first condition that failed"
+    },
+    {
+      "name": "the record does not count the seeds asked about",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "9bf8b16b0d9b6c1d56e46f7f8f7a7d1f1ccaf0e072ee81acb97f5f82c95d46f9",
+      "failedTest": "the finished game records what happened"
+    },
+    {
+      "name": "the record does not count the candidate keys sent",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "215f78b8e638da0c257730dca1e5ae0d6b90618c99d49ea5b745fd52babe1e1c",
+      "failedTest": "the finished game records what happened"
+    },
+    {
+      "name": "more counted calls than the card says",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "6743582bd977f3fab2e4782fbb89702c3897f9e1392505f370525829d794912d",
+      "failedTest": "one game allows at most 512 calls to the two counted helpers together"
+    },
+    {
+      "name": "calls to small_register are not counted against the call limit",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "0f4e46f08842fcea87a6b083c5ad197ce29b25967a999b02997817bb17265b99",
+      "failedTest": "one game allows at most 512 calls to the two counted helpers together"
+    },
+    {
+      "name": "calls to survivors are not counted against the call limit",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "2f251202b6f70966fe35340ff8d065a0dfc36661293eefbdd103126d95f20d8c",
+      "failedTest": "one game allows at most 512 calls to the two counted helpers together"
+    },
+    {
+      "name": "survivors compares only the first three known bytes",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "27dbf79b00594403e082f63236ed520c098db0e99bf926afec8b3fae82da2148",
+      "failedTest": "survivors names the candidate keys that reproduce every known byte"
+    },
+    {
+      "name": "survivors accepts a negative first seed",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "324c4a39c30c7499baed7f26653e7a013bdf9c26784e8c5a3535b7aa9e256008",
+      "failedTest": "seeds past the last seed of the 17-bit register are refused"
+    },
+    {
+      "name": "small_register accepts a count of zero",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "dae1069f30a5e1689b0ddb60f18cfcf3eb7833fe4c46fff78141d0bdafabda63",
+      "failedTest": "one call may ask about at most 2,048 seeds and 2,048 candidate keys"
+    },
+    {
+      "name": "survivors accepts a first seed that is not a whole number",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "43fb648b58315e5c27b656b38122b3e40ac19b832a57446937eb18d9a5451786",
+      "failedTest": "one call may ask about at most 2,048 seeds and 2,048 candidate keys"
+    },
+    {
+      "name": "a number is not named as the mistake",
+      "file": "src/challenge/key-recovery.ts",
+      "artifactSha256": "fd34428f151365691aa0d385621b937a17e5d9d32f403a50e9ab43b023d6cea3",
+      "failedTest": "an answer that is not five bytes is an error, not a loss"
+    }
+  ],
+  "allKilled": true
+}

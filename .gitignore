@@ -6,3 +6,4 @@ chat.md
 mutation-results.json
 /.vitest/
 /.mutation-unit-report.json
+__pycache__/

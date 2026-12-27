@@ -110,3 +110,49 @@ html{background-color:var(--background);color:var(--text)}body{margin:0;backgrou
 @media (max-width: 480px) {
   #further-reading { padding: 1rem .9rem .85rem; }
 }
+
+/* ---- Student Challenge: the callout under the hero and the shared panel after the exhibits.
+   The panel brings its own stylesheet and reads the --student-* names below, which point at this
+   lab's own colours. Measured on this palette: body text 15.7:1 on the panel surface, small muted
+   text 10.1:1, control borders (--student-border-strong) 8.8 to 11.3:1, and the accent button's
+   ink 12.1:1 — WCAG 1.4.3 and 1.4.11 with room to spare. The panel stands outside <main>, so none
+   of the #app rules above reach it. ---- */
+.challenge-callout { background: color-mix(in srgb, var(--accent) 14%, var(--surface)); }
+/* #app a would otherwise repaint this link in the page's link blue. */
+#app .challenge-callout a { color: var(--accent); font-weight: 700; }
+#challenge {
+  --student-bg: #07121b;
+  --student-bg-raised: var(--surface);
+  --student-surface: var(--surface);
+  --student-surface-2: var(--background);
+  --student-surface-3: #1b2a38;
+  --student-border: var(--border);
+  --student-border-strong: var(--text-dim);
+  --student-text: var(--text);
+  --student-text-dim: var(--text);
+  --student-text-muted: var(--text-dim);
+  --student-accent: var(--accent);
+  --student-accent-hover: var(--accent);
+  --student-accent-ink: #101923;
+  --student-neutral: var(--text-dim);
+  --student-neutral-bg: var(--surface);
+  --student-warning: #e4c36b;
+  --student-warning-bg: #2a2313;
+  --student-alarm: var(--alarm);
+  --student-alarm-bg: #2b1a1d;
+  --student-alarm-ink: #ffdede;
+  --student-ok: var(--good);
+  --student-ok-bg: #0f2620;
+  --student-ok-ink: #d6f7e6;
+  --student-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  --student-display: system-ui, sans-serif;
+  box-sizing: border-box;
+  margin: 1.2rem 0 1.5rem;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  /* A Challenge link lands the panel just under the sticky top bar, as a strip link does. */
+  scroll-margin-top: 5rem;
+}
+/* Many code fonts draw -> and == as one sign that a beginner cannot type. */
+#challenge, #challenge :is(#student-code, input, select, pre, code) { font-variant-ligatures: none; }
