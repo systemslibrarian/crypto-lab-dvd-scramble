@@ -69,7 +69,7 @@ Three known bytes leave 65,536 candidates. With more known bytes, the generatorâ
 
 ## Real-World Usage
 
-CSS was a historical DVD scrambling system. This repository does not use, parse, or decrypt DVD content. The bookâ€™s variant differs from deployed CSS in forced-bit placement and discarded early bytes.
+CSS was a historical DVD scrambling system. This repository does not use, parse, or decrypt DVD content. According to the book, its variant differs from deployed CSS in forced-bit placement and discarded early bytes.
 
 ## How to Run Locally
 
